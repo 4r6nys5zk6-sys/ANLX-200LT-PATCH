@@ -97,7 +97,6 @@ Se instalan automáticamente, excepto WAH es opcional :
 | **535Q Mono** | Wah resonante con Range y Q (B-Wah). |
 | **JB95 Mono** | Wah de carácter vocal (V-Wah). |
 
-footswich parche a pericion del usuario  Vall Santos.
 
 Los mods de TNT **Strobe tuner and footswitch LED indicators, Carry-over tap tempo, Global output balance, Footswitch labels, Unlock all display languages y Portuguese (Brazil) display language** no se ofrecen como nuevas instalaciones desde ANLX. Deben seleccionarse en el proyecto original de TNT. Los ya presentes se conservan únicamente cuando su combinación es reconocida y compatible.
 
