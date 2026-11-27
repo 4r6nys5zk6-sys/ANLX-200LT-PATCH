@@ -27,6 +27,10 @@ Permite almacenar cuatro escenas (A, B, C y D) dentro de un mismo preset, ademá
 | C | Scene C | Capture C |
 | D | Scene D | Capture D |
 
+nesecitas apagar y encender el pedal vol para que se guarde el cambio de lo contrario al apagar una escena, apagara el pedal vol.
+La personalizacion de vista scenes se reestablece en cada reinicio asi que la asignacion capture se borra en cada reinicio, si camturas constantemente puedes usar la pagina user para añadir escenas y capture A/B/C/D
+esto se solucionara en proximas actualizaciones.
+
 #### Cómo grabar una escena
 
 1. Configura los efectos que deseas utilizar.
@@ -93,6 +97,7 @@ Se instalan automáticamente, excepto WAH es opcional :
 | **535Q Mono** | Wah resonante con Range y Q (B-Wah). |
 | **JB95 Mono** | Wah de carácter vocal (V-Wah). |
 
+footswich parche a pericion del usuario  Vall Santos.
 
 Los mods de TNT **Strobe tuner and footswitch LED indicators, Carry-over tap tempo, Global output balance, Footswitch labels, Unlock all display languages y Portuguese (Brazil) display language** no se ofrecen como nuevas instalaciones desde ANLX. Deben seleccionarse en el proyecto original de TNT. Los ya presentes se conservan únicamente cuando su combinación es reconocida y compatible.
 
