@@ -1,5 +1,5 @@
-# ANLX Custom Patch LT V0.4.6 · Community
-**obligatorio cargar un NAM para habilitar Exportar zip Custom Firmware, pronto sera opcional**
+# ANLX Custom Patch LT V0.4.7 · Community
+
 
 Parcheador **no oficial** para **Valeton GP-200LT con firmware V1.8.0**. Es un único archivo HTML que se abre localmente en el navegador. El HTML **no contiene el firmware oficial** y **no se conecta a la pedalera**: recibe un BIN que tú seleccionas y genera un ZIP con un nuevo BIN y `manifest.json`.
 
@@ -12,17 +12,86 @@ Parcheador **no oficial** para **Valeton GP-200LT con firmware V1.8.0**. Es un �
 Si detectas cualquier otro fallo o comportamiento inesperado, por favor repórtalo detallando los pasos exactos para reproducirlo. Esto permitirá aislar el problema e incluir su corrección en el próximo parche.
 
 
+## 0.5 ## Guía rápida de uso
+
+### 🎛️ Scenes
+
+Permite almacenar cuatro escenas (A, B, C y D) dentro de un mismo preset, además de su estado original (BASE).
+
+#### Configuración de footswitches
+
+| Footswitch | Tap | Hold |
+|---|---|---|
+| A | Scene A | Capture A |
+| B | Scene B | Capture B |
+| C | Scene C | Capture C |
+| D | Scene D | Capture D |
+
+#### Cómo grabar una escena
+
+1. Configura los efectos que deseas utilizar.
+2. Mantén presionado el footswitch correspondiente para capturar la escena.
+3. Repite el procedimiento para las demás escenas.
+4. Regresa a BASE (desactiva todas las escenas) y guarda el preset con SAVE.
+**si cambias de preset antes de guardar el preset, los cambios no se guardaran**
+**siempre regresa a base para guardar el preset, de lo contrario la escena activa pasara a ser la base** 
+
+Para activar una escena, presiona su footswitch. Presiona nuevamente la escena activa para regresar a BASE.
+
+> [!WARNING]
+> Evita realizar cambios de escena rápidos o repetidos. Espera 1.5segundos a que termine cada transición para reducir el riesgo de lag o congelamiento de los footswitches.
+
+### 🔌 TRS Advanced
+
+Amplía las funciones de dos footswitches externos adicionales conectados a la entrada EXP/FS2 mediante un cable TRS.
+
+- En GENERAL > EXP/Footswitch, configura la entrada como FS Doble.
+- Asigna funciones Tap y Hold independientes.
+- Utiliza los pulsadores externos para alternar entre los modos Patch, Stomp, User y Scenes.
+- Configura las funciones Hold desde la tercera página del menú EXP/Footswitch.
+
+### ⚡ CTRL Momentary
+
+Permite activar temporalmente los efectos asignados a CTRL1–8 mientras se mantiene presionado un footswitch. Al soltarlo, los efectos recuperan su estado anterior.
+
+#### Ejemplo de configuración
+
+- Asigna un efecto Delay a CTRL1.
+- Configura Hold como CTRL1 Mom.
+- Configura Tap como None para obtener una respuesta más rápida.
+
+Si existe una función asignada a Tap, el umbral de activación de Momentary tiene un objetivo de 220 ms para evitar conflictos entre ambas funciones.
+
+### Configuración recomendada de los Wah
+
+Para los nuevos GCB95, 535Q y JB95 Mono:
+
+| Parámetro | Valor |
+|---|---:|
+| Range | 100 |
+| Q | 100 |
+| Volume | 30 |
+
+Estos valores son un punto de partida. Puedes ajustarlos según tu guitarra y preferencias de sonido.
+
+
 ## 1. Mods incluidos
 
 Se instalan automáticamente, excepto WAH es opcional :
 
-| Mod | Estado | Detalle |
-| --- | --- | --- |
-| **Universal Blocks** | Incluido, | Selección de familias de efectos/NONE en los bloques.**NONE BLOQUES LIBRES** |
-| **Fast patch change** | Incluido (**parche de tntexplosivesltd**) | Reduce la transición al cambiar presets,mod de TNT. |
-| **DSP Usage Meter** | Incluido | Indicador de carga de procesamiento DSP. |
-| **Cry Baby GCB95 (C-Wah)** | Incluido | Recreación digital sin medición de una unidad física de referencia. **SE SOBRESCRIBE EN EL SLOT C-WAH  |
+| Mod | Detalle |
+| --- | --- |
+| **Universal Blocks** | Selección de familias de efectos/NONE en los bloques.**NONE BLOQUES LIBRES** |
+| **Fast patch change** (**parche de tntexplosivesltd**) | Reduce la transición al cambiar presets,mod de TNT. |
+| **DSP Usage Meter** | Indicador de carga de procesamiento DSP. |
 | **Imagen De Arranque Personalizado** | Incluido | Imagen a resolución 480 × 272, preparada como GIF estático. Se puede sustituir en la interfaz. |
+| **Scenes** | Cuatro escenas por preset y retorno a BASE. |
+| **Trails** | Conserva colas de Delay y Reverb entre presets compatibles. |
+| **EXP Routing** | Enrutamiento de expresión WAH/VOL según la posición de los bloques. |
+| **TRS Advanced + CTRL Momentary** | Funciones para dos footswitches externos adicionales (FS2), Tap/Hold independientes, cambios de modo y activación momentánea de efectos. |
+| **GCB95 Mono** | Wah de respuesta clásica (C-Wah). |
+| **535Q Mono** | Wah resonante con Range y Q (B-Wah). |
+| **JB95 Mono** | Wah de carácter vocal (V-Wah). |
 
 
 Los mods de TNT **Strobe tuner and footswitch LED indicators, Carry-over tap tempo, Global output balance, Footswitch labels, Unlock all display languages y Portuguese (Brazil) display language** no se ofrecen como nuevas instalaciones desde ANLX. Deben seleccionarse en el proyecto original de TNT. Los ya presentes se conservan únicamente cuando su combinación es reconocida y compatible.
@@ -64,6 +133,17 @@ Enlaces: [firmware oficial GP-200LT V1.8.0](https://www.valeton.net/wpfd_file/gp
 Para reportar: especifica modelo, versión de boot, versión de editor, BIN de entrada, nombres de mods, pasos para reproducir. Adjunta `manifest.json` y el SHA-256 del BIN, no necesariamente el BIN completo.
 
 ## 4. Registro de cambios
+
+### V0.4.7 (27 de noviembre de 2026)
+
+- - **Scenes:** cuatro escenas A/B/C/D por preset, con retorno a BASE, acciones asignables y captura directa. Las escenas pueden activarse desde la pantalla principal y la cadena de efectos.
+- **Control de escenas:** mejoras en la gestión de eventos, restauración de BASE, feedback de LED.
+- **TRS Advanced:** funciones para dos footswitches externos adicionales conectados a EXP/FS2 (FS Doble), con acciones Tap y Hold independientes y acceso a los modos Patch, Stomp, User y Scenes. Nueva página de configuración EXP/Footswitch para Hold.
+- **CTRL Momentary:** activa temporalmente los bloques asignados a CTRL mientras se mantiene pulsado el footswitch y restaura el estado al soltar.
+- **Trails:** mantiene las colas de Delay y Reverb durante cambios de preset compatibles, cuando coinciden orden, modelo y parámetros de los bloques correspondientes.
+- **EXP Routing:** adapta la conmutación EXP1 A/B a las familias WAH/VOL en su posición real dentro de Universal Blocks.
+- **Tres Wah mono nuevos:** GCB95 (C-Wah), 535Q (B-Wah) y JB95 (V-Wah). Sustituyen las recreaciones anteriores.
+- **DSP Load:** indicador de tiempo de procesamiento; conserva las mejoras de visualización en escenas.
 
 ### V0.4.6 (17 de noviembre de 2026)
 
