@@ -52,7 +52,7 @@ Amplía las funciones de dos footswitches externos adicionales conectados a la e
 
 ### ⚡ CTRL Momentary
 
-Permite activar temporalmente los efectos asignados a CTRL1–8 mientras se mantiene presionado un footswitch. Al soltarlo, los efectos recuperan su estado anterior.
+Permite activar temporalmente los efectos asignados a CTRL1–4 mientras se mantiene presionado un footswitch. Al soltarlo, los efectos recuperan su estado anterior.
 
 #### Ejemplo de configuración
 
