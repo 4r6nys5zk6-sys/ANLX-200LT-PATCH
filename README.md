@@ -138,9 +138,13 @@ Para reportar: especifica modelo, versión de boot, versión de editor, BIN de e
 
 ## 4. Registro de cambios
 
+### V0.4.7 R16 (27 de noviembre de 2026)
+
+- **Mejora de optimizacion de escenas**
+
 ### V0.4.7 (27 de noviembre de 2026)
 
-- - **Scenes:** cuatro escenas A/B/C/D por preset, con retorno a BASE, acciones asignables y captura directa. Las escenas pueden activarse desde la pantalla principal y la cadena de efectos.
+- **Scenes:** cuatro escenas A/B/C/D por preset, con retorno a BASE, acciones asignables y captura directa. Las escenas pueden activarse desde la pantalla principal y la cadena de efectos.
 - **Control de escenas:** mejoras en la gestión de eventos, restauración de BASE, feedback de LED.
 - **TRS Advanced:** funciones para dos footswitches externos adicionales conectados a EXP/FS2 (FS Doble), con acciones Tap y Hold independientes y acceso a los modos Patch, Stomp, User y Scenes. Nueva página de configuración EXP/Footswitch para Hold.
 - **CTRL Momentary:** activa temporalmente los bloques asignados a CTRL mientras se mantiene pulsado el footswitch y restaura el estado al soltar.
