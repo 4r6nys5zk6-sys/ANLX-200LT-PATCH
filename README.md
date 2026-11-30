@@ -138,6 +138,9 @@ Para reportar: especifica modelo, versión de boot, versión de editor, BIN de e
 
 ## 4. Registro de cambios
 
+### V0.4.7 scenes fix (30 de noviembre de 2026)
+- **Reescrito el motor de seleccion de escenas** Esta mejora desaparece el congelamiento del cambio rápido entre escenas.
+
 ### V0.4.7 R16 (27 de noviembre de 2026)
 
 - **Mejora de optimizacion de escenas**
