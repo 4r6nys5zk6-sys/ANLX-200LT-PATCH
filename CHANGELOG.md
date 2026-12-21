@@ -13,6 +13,9 @@
   enlaza a este repositorio. Los enlaces a GitHub e Instagram quedaron arriba,
   en el encabezado de la página y al inicio de este repo, y se quitó la
   mención de versiones precompiladas.
+- Arreglo: la sección de carga de perfiles NAM quedaba recortada en la 0.4.7
+  (la altura de la zona de imagen y NAM no incluía la sección NAM); ahora se
+  ve completa y carga perfiles.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
