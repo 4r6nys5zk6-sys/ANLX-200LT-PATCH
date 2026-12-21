@@ -1,0 +1,41 @@
+# Registro de cambios — ANLX Custom Patch LT · Community
+
+## Página
+
+### 21 Dic 2026
+- La página se mudó de GitHub Pages a su nuevo sitio:
+  https://muse.ai/s/anlx-community-qxe6xaxjxiwrxrxla/PaBfTAepwTPQsc7DgdTfuXyP-wKQDUq6Frkpbqtm_7w
+- La dirección anterior de GitHub Pages redirige al nuevo sitio.
+
+### 19–20 Dic 2026
+- Página reactivada con anuncio de la v0.4.7.
+- Flujo en una sola página: eliges versión, cargas tu BIN, imagen de arranque
+  y perfiles NAM, y generas.
+- Idiomas: español, inglés y portugués.
+- Apartado de carga de perfiles NAM visible también en la 0.4.7.
+- Enlace al parcheador de TNT.
+- `manifest.json` reducido a huellas SHA-256 y versión.
+- Reconocimiento verificado: BIN oficial, BIN de TNT y BIN de versiones
+  anteriores de ANLX; BIN corrupto o incompatible rechazado con mensaje claro.
+
+### 14 Dic 2026
+- Primera publicación de la página; desactivada el mismo día porque no
+  aceptaba algunas versiones anteriores de ANLX.
+- Arreglo de reconocimiento (15 Dic): la página acepta oficial, TNT y
+  versiones anteriores legítimas de ANLX.
+
+## Firmware
+
+### 0.4.7 SCENES-FIX
+- Scenes BASE + A–D corregidas: vuelven a la base con un toque, sin perder tu
+  acomodo.
+- Universal Blocks y NAM A2 Lite con 32 posiciones para perfiles NAM.
+- Wahs mono JB95, GCB95 y 535Q hechos a estilo de los originales.
+- Imagen de arranque 480×272 reemplazable.
+- Acepta BIN oficial, de TNT y de versiones anteriores de ANLX.
+
+### 0.4.6 Community
+- Primera edición Community: Universal Blocks, NAM A2 Lite y medidor de uso
+  DSP.
+- Imagen de arranque reemplazable.
+- Necesita al menos un perfil NAM cargado para generar.

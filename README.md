@@ -1,11 +1,11 @@
 # ANLX Custom Patch LT · Community
 
-> **ANLX Custom Firmware · Valeton GP-200LT · v0.4.7 disponible en GitHub.**
+> **ANLX Custom Firmware · Valeton GP-200LT · v0.4.7 disponible.**
 > Pronto nuevas actualizaciones. Este firmware custom es gratuito, sin fines de lucro.
 
 Genera tu firmware ANLX para la **Valeton GP-200LT** directamente en la página:
 
-**https://4r6nys5zk6-sys.github.io/ANLX-200LT-PATCH/**
+**https://muse.ai/s/anlx-community-qxe6xaxjxiwrxrxla/PaBfTAepwTPQsc7DgdTfuXyP-wKQDUq6Frkpbqtm_7w**
 
 Eliges la versión, cargas tu BIN y la página genera un ZIP con el BIN modificado
 y su `manifest.json` (solo las huellas SHA-256 y la versión). Todo se procesa
@@ -21,7 +21,8 @@ en esta página.
   NAM A2 Lite, medidor DSP e imagen de arranque. Necesita al menos un perfil
   NAM cargado para generar.
 
-Pronto nuevas actualizaciones.
+Pronto nuevas actualizaciones. El historial de cambios está en
+[CHANGELOG.md](CHANGELOG.md).
 
 ## Qué BIN acepta la página
 
