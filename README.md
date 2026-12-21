@@ -3,9 +3,11 @@
 > **ANLX Custom Firmware · Valeton GP-200LT · v0.4.7 disponible.**
 > Pronto nuevas actualizaciones. Este firmware custom es gratuito, sin fines de lucro.
 
-Genera tu firmware ANLX para la **Valeton GP-200LT** directamente en la página:
+**Página oficial:** https://muse.ai/s/anlx-community-qxe6xaxjxiwrxrxla/PaBfTAepwTPQsc7DgdTfuXyP-wKQDUq6Frkpbqtm_7w
 
-**https://muse.ai/s/anlx-community-qxe6xaxjxiwrxrxla/PaBfTAepwTPQsc7DgdTfuXyP-wKQDUq6Frkpbqtm_7w**
+Mod hecho por [@anlex.505](https://www.instagram.com/anlex.505/) en Instagram.
+
+Genera tu firmware ANLX para la **Valeton GP-200LT** directamente en la página.
 
 Eliges la versión, cargas tu BIN y la página genera un ZIP con el BIN modificado
 y su `manifest.json` (solo las huellas SHA-256 y la versión). Todo se procesa

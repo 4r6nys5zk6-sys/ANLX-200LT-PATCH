@@ -10,7 +10,9 @@
   recorta el botón PT en pantallas estrechas; el anuncio ya no menciona GitHub.
 - Crédito en la página y en este repo: mod hecho por
   [@anlex.505](https://www.instagram.com/anlex.505/) en Instagram; la página
-  enlaza a este repositorio.
+  enlaza a este repositorio. Los enlaces a GitHub e Instagram quedaron arriba,
+  en el encabezado de la página y al inicio de este repo, y se quitó la
+  mención de versiones precompiladas.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
