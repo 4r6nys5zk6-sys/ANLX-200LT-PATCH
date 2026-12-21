@@ -193,7 +193,7 @@ function resize(){
   const logo=d.getElementById('step-logo'), nam=d.getElementById('step-nam');
   const nc=d.getElementById('nam-count'); if(nc){ const t=(nc.textContent||'').trim(); document.getElementById('sum-nam').textContent=t||L[lang].namNone; }
   let h=logo?logo.scrollHeight:0;
-  if(current==='046'&&nam) h+=nam.scrollHeight+18;
+  if(nam) h+=nam.scrollHeight+18;
   frame.style.height=Math.max(220,h+64)+'px';
 }
 function applyFile(file){
