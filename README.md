@@ -42,6 +42,8 @@ rechaza con un mensaje claro, sin generar nada.
 
 ## Créditos y licencia
 
+Mod hecho por [@anlex.505](https://www.instagram.com/anlex.505/) en Instagram.
+
 ANLX se apoya en el trabajo de TNT y de Goaltoday, a quienes agradecemos la base.
 El parcheador de TNT está en https://github.com/tntexplosivesltd/gp200-patcher.
 Proyecto independiente, sin afiliación con Valeton.

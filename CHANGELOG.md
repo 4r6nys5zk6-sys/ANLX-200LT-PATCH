@@ -6,6 +6,11 @@
 - La página se mudó de GitHub Pages a su nuevo sitio:
   https://muse.ai/s/anlx-community-qxe6xaxjxiwrxrxla/PaBfTAepwTPQsc7DgdTfuXyP-wKQDUq6Frkpbqtm_7w
 - La dirección anterior de GitHub Pages redirige al nuevo sitio.
+- Corrección móvil en el nuevo sitio: la barra superior ya no desborda ni
+  recorta el botón PT en pantallas estrechas; el anuncio ya no menciona GitHub.
+- Crédito en la página y en este repo: mod hecho por
+  [@anlex.505](https://www.instagram.com/anlex.505/) en Instagram; la página
+  enlaza a este repositorio.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
