@@ -16,11 +16,9 @@
 - Arreglo: la sección de carga de perfiles NAM quedaba recortada en la 0.4.7
   (la altura de la zona de imagen y NAM no incluía la sección NAM); ahora se
   ve completa y carga perfiles.
-- Arreglo de descarga: en teléfonos la descarga automática del ZIP podía no
-  ocurrir; ahora al generar aparece un botón visible «DESCARGAR ZIP» para
-  bajarlo con un toque. En iPhone, donde el navegador interno bloquea la
-  descarga directa, el botón abre la hoja de compartir del sistema para
-  guardar el ZIP en Archivos.
+- La página entrega ahora el puro BIN al generar, sin ZIP ni manifest y sin
+  botón extra de descarga: «GENERAR MI ANLX» genera y entrega el archivo
+  .bin listo para el editor de Valeton.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
