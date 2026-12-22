@@ -18,7 +18,9 @@
   ve completa y carga perfiles.
 - Arreglo de descarga: en teléfonos la descarga automática del ZIP podía no
   ocurrir; ahora al generar aparece un botón visible «DESCARGAR ZIP» para
-  bajarlo con un toque.
+  bajarlo con un toque. En iPhone, donde el navegador interno bloquea la
+  descarga directa, el botón abre la hoja de compartir del sistema para
+  guardar el ZIP en Archivos.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
