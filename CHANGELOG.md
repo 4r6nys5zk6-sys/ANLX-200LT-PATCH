@@ -16,6 +16,9 @@
 - Arreglo: la sección de carga de perfiles NAM quedaba recortada en la 0.4.7
   (la altura de la zona de imagen y NAM no incluía la sección NAM); ahora se
   ve completa y carga perfiles.
+- Arreglo de descarga: en teléfonos la descarga automática del ZIP podía no
+  ocurrir; ahora al generar aparece un botón visible «DESCARGAR ZIP» para
+  bajarlo con un toque.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
