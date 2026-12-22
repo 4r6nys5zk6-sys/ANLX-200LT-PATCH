@@ -19,6 +19,10 @@
 - La página entrega ahora el puro BIN al generar, sin ZIP ni manifest y sin
   botón extra de descarga: «GENERAR MI ANLX» genera y entrega el archivo
   .bin listo para el editor de Valeton.
+- La página volvió también a GitHub Pages
+  (https://4r6nys5zk6-sys.github.io/ANLX-200LT-PATCH/), porque el alojamiento
+  de Muse bloquea la entrega del archivo generado en Safari y otros
+  navegadores; el sitio de Muse queda como espejo.
 
 ### 19–20 Dic 2026
 - Página reactivada con anuncio de la v0.4.7.
