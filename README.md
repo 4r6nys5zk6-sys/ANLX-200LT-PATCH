@@ -7,7 +7,6 @@
 
 Espejo en Muse: https://muse.ai/s/anlx-community-qxe6xaxjxiwrxrxla/PaBfTAepwTPQsc7DgdTfuXyP-wKQDUq6Frkpbqtm_7w
 
-Mod hecho por [@anlex.505](https://www.instagram.com/anlex.505/) en Instagram.
 
 Genera tu firmware ANLX para la **Valeton GP-200LT** directamente en la página.
 
@@ -46,7 +45,6 @@ rechaza con un mensaje claro, sin generar nada.
 
 ## Créditos y licencia
 
-Mod hecho por [@anlex.505](https://www.instagram.com/anlex.505/) en Instagram.
 
 ANLX se apoya en el trabajo de TNT y de Goaltoday, a quienes agradecemos la base.
 El parcheador de TNT está en https://github.com/tntexplosivesltd/gp200-patcher.
