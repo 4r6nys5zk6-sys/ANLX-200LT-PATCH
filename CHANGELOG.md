@@ -1,5 +1,34 @@
 # Registro de cambios — ANLX Custom Patch LT · Community
 
+## v0.4.8 Community — 28 Dic 2026
+
+Novedades y correcciones frente a la 0.4.7:
+
+- Escenas con color personalizable por escena y parpadeo (Blink, idea de
+  Vall Santos).
+- SnapTone optimizado (idea de zxmarcos, waveod).
+- Vúmetro IN/OUT nuevo y EQ global con espectro.
+- Efectos incluidos: Wah Blues Signature, Wah Clásico 95, Wah Multi-Q 535,
+  Pitch Wham 5, Echo Carbón y Nano Cab (basados en Dunlop JB95/GCB95/535Q,
+  DigiTech Whammy V y MXR Carbon Copy).
+- Características simplificadas: efectos y mods ya van incluidos; solo
+  personalizas el blink y los colores de escena, eliges 4 mods de TNT
+  (tap tempo, balance de salida, desbloquear idiomas y portugués) y tu
+  imagen de arranque. Crédito a TNT (tntexplosivesltd).
+- Universal Blocks, NAM A2 Lite, medidor DSP, Scenes, Trails y expresión
+  wah de Goaltoday.
+- Colores Stomp en pantalla, nombres de escenas, Trails y expresión por
+  bloque.
+- Imagen de arranque ANLX V0.4.8, sin animación.
+- Pantalla de información: «GP200LT ANLX V0.4.8 V1.8.0» y
+  «IG: @anlex.505, Custom Hecho en Mexico». Crédito con Instagram
+  (@anlex.505) en la página.
+- Correcciones: escenas, selección de efectos y medidores revisados.
+- La 0.4.8 acepta el BIN oficial V1.8.0, un BIN de TNT y BIN de versiones
+  anteriores de ANLX (0.4.7 y 0.4.6), conservando tus perfiles NAM y tu
+  imagen de arranque personalizada. La 0.4.7 y la 0.4.6 siguen disponibles
+  en la página.
+
 ## Página
 
 ### 21 Dic 2026
